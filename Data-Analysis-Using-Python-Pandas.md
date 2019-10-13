@@ -91,8 +91,22 @@ x.dot(y) # dot product
 ## Pandas
 Pandas stands for “Python Data Analysis Library”. It is a high-performance, easy-to-use data structures and data analysis tools for the Python programming language.
 Video on Pandas/Python from Pandas website - https://www.youtube.com/watch?v=_T8LGqJtuGc
+> Python has long been great for data munging and preparation, but less so for data analysis and modeling. _pandas_ helps fill this gap, enabling you to carry out your entire data analysis workflow in Python without having to switch to a more domain specific language like R.
 
+* A fast and efficient DataFrame object for data manipulation with integrated indexing;
+* Tools for reading and writing data between in-memory data structures and different formats: CSV and text files, Microsoft Excel, SQL databases, and the fast HDF5 format;
+* Intelligent data alignment and integrated handling of missing data: gain automatic label-based alignment in computations and easily manipulate messy data into an orderly form;
+* Flexible reshaping and pivoting of data sets;
+* Intelligent label-based slicing, fancy indexing, and subsetting of large data sets;
+* Columns can be inserted and deleted from data structures for size mutability;
+* Aggregating or transforming data with a powerful group by engine allowing split-apply-combine operations on data sets;
+* High performance merging and joining of data sets;
+* Hierarchical axis indexing provides an intuitive way of working with high-dimensional data in a lower-dimensional data structure;
+* Time series-functionality: date range generation and frequency conversion, moving window statistics, moving window linear regressions, date shifting and lagging. Even create domain-specific time offsets and join time series without losing data;
+* Highly optimized for performance, with critical code paths written in Cython or C.
+* Python with pandas is in use in a wide variety of academic and commercial domains, including Finance, Neuroscience, Economics, Statistics, Advertising, Web Analytics, and more.
 2. how pandas integrates with matplotlib
+
 3. when pandas is better/worse than excel
 4. how pandas integrates with excel (you can do a ton of formatting programmatically before saving to excel, see here: https://pandas.pydata.org/pandas-docs/stable/user_guide/style.html)
 5. some sort of cool example with graphics
