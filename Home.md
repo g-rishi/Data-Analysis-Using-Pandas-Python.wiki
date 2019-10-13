@@ -51,6 +51,10 @@ lastname = 'Christopher Arthur Hansen Brooks'.split(' ')[-1] # [-1] selects the 
 print(firstname)
 print(lastname)
 ```
+
+``` 
+# Reading CSV files
+
 ***
 
 2. how pandas integrates with matplotlib
