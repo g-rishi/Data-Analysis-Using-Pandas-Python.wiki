@@ -90,6 +90,7 @@ x.dot(y) # dot product
 ***
 ## Pandas
 Pandas stands for “Python Data Analysis Library”. It is a high-performance, easy-to-use data structures and data analysis tools for the Python programming language.
+Video on Pandas/Python from Pandas website - https://www.youtube.com/watch?v=_T8LGqJtuGc
 
 2. how pandas integrates with matplotlib
 3. when pandas is better/worse than excel
