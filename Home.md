@@ -24,12 +24,31 @@ multiply_numbers(1, 2)
 ```
 
 ```
-# Python Function 
-def multiply_numbers(x, y):
-    return x * y
+# Data Structures in Python
+# tuples - Immutable - Cannot change after construction.
+x = (1, 'a', 2, 'b')
+type(x)
+x.append(3.3)
+print(x)
 
-multiply_numbers(1, 2)
+# list - Mutable
+x = [1, 'a', 2, 'b']
+type(x)
+x.append(3.3)
+print(x)
 ```
+
+# Append or concat to list
+[1,2] + [3,4]
+
+# Last element
+x[-1]
+
+# Strings/Arrays
+firstname = 'Christopher Arthur Hansen Brooks'.split(' ')[0] # [0] selects the first element of the list
+lastname = 'Christopher Arthur Hansen Brooks'.split(' ')[-1] # [-1] selects the last element of the list
+print(firstname)
+print(lastname)
 
 ***
 
