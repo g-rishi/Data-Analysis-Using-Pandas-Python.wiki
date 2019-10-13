@@ -54,7 +54,38 @@ print(lastname)
 
 ``` 
 # Reading CSV files
+import csv
 
+%precision 2
+
+with open('mpg.csv') as csvfile:
+    mpg = list(csv.DictReader(csvfile))
+    
+mpg[:3] # The first three dictionaries in our list.
+
+# average city fuel economy across all cars. 
+print(sum(float(d['cty']) for d in mpg) / len(mpg))
+
+# average hwy fuel economy across all cars.
+sum(float(d['hwy']) for d in mpg) / len(mpg) 
+
+Let's  group the cars by number of cylinder, and finding the average cty mpg for each group.
+```
+
+Before we move to Pandas, Let's check out numpy
+```
+import numpy as np
+mylist = [1, 2, 3]
+x = np.array(mylist)
+x
+
+y = np.array([4, 5, 6])
+y
+
+print(x + y) # elementwise addition     [1 2 3] + [4 5 6] = [5  7  9]
+print(x - y) # elementwise subtraction  [1 2 3] - [4 5 6] = [-3 -3 -3]
+
+x.dot(y) # dot product
 ***
 
 2. how pandas integrates with matplotlib
