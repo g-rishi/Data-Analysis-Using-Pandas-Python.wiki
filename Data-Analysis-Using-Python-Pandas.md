@@ -88,6 +88,8 @@ print(x - y) # elementwise subtraction  [1 2 3] - [4 5 6] = [-3 -3 -3]
 x.dot(y) # dot product
 ```
 ***
+## Pandas
+Pandas stands for “Python Data Analysis Library”. It is a high-performance, easy-to-use data structures and data analysis tools for the Python programming language.
 
 2. how pandas integrates with matplotlib
 3. when pandas is better/worse than excel
