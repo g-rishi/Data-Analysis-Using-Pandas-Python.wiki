@@ -38,6 +38,7 @@ x.append(3.3)
 print(x)
 ```
 
+```
 # Append or concat to list
 [1,2] + [3,4]
 
@@ -49,7 +50,7 @@ firstname = 'Christopher Arthur Hansen Brooks'.split(' ')[0] # [0] selects the f
 lastname = 'Christopher Arthur Hansen Brooks'.split(' ')[-1] # [-1] selects the last element of the list
 print(firstname)
 print(lastname)
-
+```
 ***
 
 2. how pandas integrates with matplotlib
