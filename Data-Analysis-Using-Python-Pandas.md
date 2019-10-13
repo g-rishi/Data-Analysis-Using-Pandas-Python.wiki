@@ -153,8 +153,31 @@ purchase_3 = pd.Series({'Name': 'Ghi',
 df = pd.DataFrame([purchase_1, purchase_2, purchase_3], index=['Store 1', 'Store 1', 'Store 2'])
 df.head()
 ```
-2. how pandas integrates with matplotlib
+```
+# Merge two dataframe
+staff_df = pd.DataFrame([{'First Name': 'Kelly', 'Last Name': 'Desjardins', 'Role': 'Director of HR'},
+                         {'First Name': 'Sally', 'Last Name': 'Brooks', 'Role': 'Course liasion'},
+                         {'First Name': 'James', 'Last Name': 'Wilde', 'Role': 'Grader'}])
+student_df = pd.DataFrame([{'First Name': 'James', 'Last Name': 'Hammond', 'School': 'Business'},
+                           {'First Name': 'Mike', 'Last Name': 'Smith', 'School': 'Law'},
+                           {'First Name': 'Sally', 'Last Name': 'Brooks', 'School': 'Engineering'}])
+staff_df
+student_df
+pd.merge(staff_df, student_df, how='inner', left_on=['First Name','Last Name'], right_on=['First Name','Last Name'])
+```
+```
+## Group By
+mpg = pd.read_csv('mpg.csv')
+...
+```
 
-3. when pandas is better/worse than excel
-4. how pandas integrates with excel (you can do a ton of formatting programmatically before saving to excel, see here: https://pandas.pydata.org/pandas-docs/stable/user_guide/style.html)
-5. some sort of cool example with graphics
+### Practice 
+https://www.theramenrater.com/resources-2/the-list/
+
+***
+
+### Pandas vs Excel
+
+### Pandas plot examples
+https://seaborn.pydata.org/index.html
+https://bokeh.pydata.org/en/latest/docs/gallery.html
