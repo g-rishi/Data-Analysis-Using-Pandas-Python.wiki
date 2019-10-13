@@ -86,6 +86,7 @@ print(x + y) # elementwise addition     [1 2 3] + [4 5 6] = [5  7  9]
 print(x - y) # elementwise subtraction  [1 2 3] - [4 5 6] = [-3 -3 -3]
 
 x.dot(y) # dot product
+```
 ***
 
 2. how pandas integrates with matplotlib
